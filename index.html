@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MelodyHub — La Enciclopedia Musical</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🎵</span>
+        <span class="logo-text">MelodyHub</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="pages/artistas.html">Artistas</a>
+        <a href="pages/generos.html">Géneros</a>
+        <a href="pages/admin.html" class="admin-link">⚙ Admin</a>
+      </nav>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Buscar artista..." autocomplete="off" />
+        <button onclick="buscar()">🔍</button>
+        <div id="searchResults" class="search-dropdown"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <h1>La Enciclopedia Musical Definitiva</h1>
+      <p>Descubre la historia, trayectoria y discografía de tus artistas favoritos. Información actualizada con inteligencia artificial.</p>
+      <div class="hero-search">
+        <input type="text" id="heroSearch" placeholder="¿Qué artista quieres conocer?" />
+        <button onclick="buscarHero()">Buscar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-bar">
+    <div class="container stats-inner">
+      <div class="stat"><span id="totalArtistas">0</span><small>Artistas</small></div>
+      <div class="stat"><span>50+</span><small>Géneros</small></div>
+      <div class="stat"><span>∞</span><small>Actualizado con IA</small></div>
+    </div>
+  </section>
+
+  <!-- ARTISTAS DESTACADOS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Artistas Destacados</h2>
+        <a href="pages/artistas.html" class="ver-todos">Ver todos →</a>
+      </div>
+      <div class="artists-grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <!-- GÉNEROS -->
+  <section class="section generos-section">
+    <div class="container">
+      <h2>Explora por Género</h2>
+      <div class="generos-grid">
+        <a href="pages/artistas.html?genero=pop" class="genero-card" style="--c:#e91e8c">🎤 Pop</a>
+        <a href="pages/artistas.html?genero=reggaeton" class="genero-card" style="--c:#ff6b35">🔥 Reggaetón</a>
+        <a href="pages/artistas.html?genero=rock" class="genero-card" style="--c:#6c3483">🎸 Rock</a>
+        <a href="pages/artistas.html?genero=hiphop" class="genero-card" style="--c:#1a1a2e">🎧 Hip-Hop</a>
+        <a href="pages/artistas.html?genero=electronica" class="genero-card" style="--c:#00b4d8">⚡ Electrónica</a>
+        <a href="pages/artistas.html?genero=salsa" class="genero-card" style="--c:#f7b731">🥁 Salsa</a>
+        <a href="pages/artistas.html?genero=bachata" class="genero-card" style="--c:#c0392b">❤️ Bachata</a>
+        <a href="pages/artistas.html?genero=jazz" class="genero-card" style="--c:#2c3e50">🎷 Jazz</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">🎵 MelodyHub</div>
+      <p>La enciclopedia musical impulsada por IA</p>
+      <p style="font-size:12px;opacity:.5;">© 2025 MelodyHub. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/db.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
